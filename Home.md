@@ -1,6 +1,7 @@
-# Contents:
+# Contents
+
 * [Backlog & Planning](https://trello.com/b/lLn5gLPr/groep-9)
-* [Code Conventions]()
+* [Code Conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Code-Conventions)
 * [Version Control Conventions]()
 * [Styleguide]()
 * [Pipeline Agreements]()
