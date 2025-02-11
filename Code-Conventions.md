@@ -37,6 +37,20 @@ Optionally a variant number can be added for different variants of a file.
 
 ---
 
+## Variables
+
+Variable names must be in PascalCase and have a clear meaning with a small amount of words. Booleans should also have a yes/no prefix, such as `Can`, `Is` or `Has`.
+
+Try to categorize variables as much as possible, especially public variables. Categories can also be nested.
+
+Example:
+
+![Variables](https://github.com/user-attachments/assets/595181e3-0659-4c4d-a56f-ce930c946a94)
+
+![Category](https://github.com/user-attachments/assets/37911b7b-df15-4db1-882d-6ee56b15266f)
+
+---
+
 ## Comments
 
 Every block of code needs to be commented with information about what the code does and/or why a specific thing is done.
