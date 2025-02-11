@@ -55,7 +55,7 @@ Example:
 
 Function names must also be in PascalCase and have a name that describes what it does.
 
-Replicated functions are prefixed with either `Multicast_`, `Server_` or `Client` based on the replication settings.
+Replicated functions are prefixed with either `Multicast_`, `Server_` or `Client_` based on the replication settings.
 
 ---
 
