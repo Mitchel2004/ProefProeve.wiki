@@ -25,6 +25,8 @@ The description is a short summary of what has been worked on.
 <br/>
 For example, `<Art> [Player]: Added eyes to character material` makes it clear what the commit did.
 
+---
+
 ## Branches
 
 ### Main
