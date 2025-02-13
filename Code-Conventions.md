@@ -17,6 +17,7 @@ Optionally a variant number can be added for different variants of a file.
 |BPI|Blueprint Interface|
 |BPMLib|Blueprint Macro Library|
 |BT|Behavior Tree|
+|BTTask|Behavior Tree Task|
 |E|Enumeration|
 |IA|Input Action|
 |IMC|Input Mapping Context|
