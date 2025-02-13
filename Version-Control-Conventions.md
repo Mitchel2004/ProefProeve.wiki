@@ -33,24 +33,18 @@ The [`main`](https://github.com/Mitchel2004/ProefProeve/tree/main) branch is onl
 
 ### Develop
 
-The [`develop`](https://github.com/Mitchel2004/ProefProeve/tree/develop) branch is where finished features/changes are pushed to. It should not contain any errors and could be a playable demo.
-
-### Art
-
-The [`art`](https://github.com/Mitchel2004/ProefProeve/tree/art) branch is where all finished art is pushed to. This is separate from [develop](https://github.com/Mitchel2004/ProefProeve/wiki/Version-Control-Conventions#develop) to prevent problems with art and code.
-<br/>
-`develop` should first merge into `art` so bugs can be fixed on the `art` branch, afterwhich it can be merged into `develop`.
+The [`develop`](https://github.com/Mitchel2004/ProefProeve/tree/develop) branch is where finished features/changes are pushed to. It should not contain any errors and should have the possibility to be a playable demo.
 
 ### Folders
 
 #### Feature
 
-In the feature folder are all branches that are working on a feature.
+In the feature folder are all branches that are working on a feature. After a feature is finished and passed the review, a pull request can be made to merge it with `develop`.
 <br/>
 Examples: `feature/PlayerMovement`, `feature/WidgetInteraction`
 
 #### Art
 
-In the art folder are all branches that contain an art component.
+In the art folder are all branches that contain an art component. After the art is reviewed and implemented, a pull request can be made to merge it with `develop`.
 <br/>
 Examples: `art/BlockoutLevel`, `art/StartUI`
