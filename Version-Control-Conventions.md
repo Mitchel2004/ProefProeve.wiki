@@ -50,3 +50,15 @@ Examples: `feature/PlayerMovement`, `feature/WidgetInteraction`
 In the art folder are all branches that contain an art component. After the art is reviewed and implemented, a pull request can be made to merge it with `develop`.
 <br/>
 Examples: `art/BlockoutLevel`, `art/StartUI`
+
+---
+
+## Pull Requests
+
+When a branch has been finished, a [pull request](https://github.com/Mitchel2004/ProefProeve/pulls) can be made. This will allow other collaborators to review and test the changes before it is merged with another branch.
+
+The title of the new pull request should be the full name of the branch, for example: `feature/PlayerMovement`.
+<br/>
+The description of the pull request should explain in more detail what the changes are and how they can possibly be tested.
+
+After any feedback has been processed, the branch may be merged with the target branch.
