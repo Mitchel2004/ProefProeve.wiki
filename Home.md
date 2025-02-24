@@ -6,6 +6,6 @@
 * [Styleguide]()
 * [Pipeline Agreements]()
 * [Blueprint Files](https://mitchel2004.github.io/BlueprintFiles/)
-* Technical Designs
+* [Technical Designs](https://github.com/Mitchel2004/ProefProeve/wiki/Technical-Designs)
     * [Enemy AI Pathfinding Technical Design]()
     * [Interaction System Technical Design]()
