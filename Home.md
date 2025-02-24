@@ -6,4 +6,6 @@
 * [Styleguide]()
 * [Pipeline Agreements]()
 * [Blueprint Files](https://mitchel2004.github.io/BlueprintFiles/)
-* [Documentation]()
+* Technical Designs
+    * [Enemy AI Pathfinding Technical Design]()
+    * [Interaction System Technical Design]()
