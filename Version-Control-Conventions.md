@@ -60,5 +60,7 @@ When a branch has been finished, a [pull request](https://github.com/Mitchel2004
 The title of the new pull request should be the full name of the branch, for example: `feature/PlayerMovement`.
 <br/>
 The description of the pull request should explain in more detail what the changes are and how they can possibly be tested.
+<br/>
+The files that were changed should be clearly listed so other people know where to look for the files.
 
 After any feedback has been processed, the branch may be merged with the target branch.
