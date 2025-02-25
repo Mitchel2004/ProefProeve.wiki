@@ -3,7 +3,7 @@
 * [Backlog & Planning](https://trello.com/b/lLn5gLPr/groep-9) (Trello)
 * [Code Conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Code-Conventions)
 * [Version Control Conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Version-Control-Conventions)
-* [Styleguide]()
+* [Styleguide](https://github.com/Mitchel2004/ProefProeve/wiki/Styleguide)
 * [Pipeline Agreements](https://github.com/Mitchel2004/ProefProeve/wiki/Pipeline-Agreements)
 * [Blueprint Files](https://mitchel2004.github.io/BlueprintFiles/)
 * [Technical Designs](https://github.com/Mitchel2004/ProefProeve/wiki/Technical-Designs)
