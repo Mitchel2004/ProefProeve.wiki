@@ -86,6 +86,8 @@ flowchart TB
     range-- False -->root
 ```
 
+The animation can be handled via an Animation Blend Space, an asset where you can set 2 different animations and blend between them with a value. The sound can be randomly played via the AI controller and ambience can be played on start and loop.
+
 ---
 
 ## Interaction System Technical Design
