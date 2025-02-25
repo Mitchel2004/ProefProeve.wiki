@@ -19,6 +19,7 @@ Optionally a variant number can be added for different variants of a file.
 |BT|Behavior Tree|
 |BTTask|Behavior Tree Task|
 |E|Enumeration|
+|EQ|Environment Query|
 |IA|Input Action|
 |IMC|Input Mapping Context|
 |L|Level|
