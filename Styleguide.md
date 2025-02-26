@@ -8,7 +8,7 @@ Our goal is to make a functional game, in which AI plays a creative role. We cho
 
 You as the player have to escape from an 1800's English city where a porcelain doll is haunting you. You have to dwell in the narrow streets of the city to look for the key of the city gate. It is very foggy and you can't see much. Luckily you have a small lantern with you to see a little bit more around you. When the doll is near, you can hear heartbeats.
 
-## Moodboard
+## Moodboards
 
 We chose for an 1800's old English scene. This was our first moodboard when we agreed on the scene of the game.
 
@@ -36,7 +36,7 @@ We want to use dark and muddy colors, because the game is set at night and there
 
 ![Colors](https://github.com/user-attachments/assets/da8cbe49-15e0-4c3f-a86f-99e8f877cdd7)
 
-## Font
+## Fonts
 
 [*Another Danger*](https://www.dafont.com/another-danger.font) by [The Branded Quotes](https://www.dafont.com/the-branded-quotes.d6189) for the title.
 
