@@ -31,7 +31,7 @@ Optionally a variant number can be added for different variants of a file.
 |PPM|Post Process Material|
 |S|Structure|
 |SC|Sound Cue|
-|SK|Skeletal Mesh|
+|SKM|Skeletal Mesh|
 |SM|Static Mesh|
 |SMF|Static Mesh Foliage|
 |T|Texture|
