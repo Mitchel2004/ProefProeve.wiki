@@ -4,9 +4,13 @@
 
 Our goal is to make a functional game, in which AI plays a creative role. We chose to make an enemy with AI pathfinding to realize this role. Because AI pathfinding isn't very special on its own, we as a team decided to create a horror game with the AI as enemy.
 
+---
+
 ## Story
 
 You as the player have to escape from an 1800's English city where a porcelain doll is haunting you. You have to dwell in the narrow streets of the city to look for the key of the city gate. It is very foggy and you can't see much. Luckily you have a small lantern with you to see a little bit more around you. When the doll is near, you can hear heartbeats.
+
+---
 
 ## Moodboards
 
@@ -25,10 +29,14 @@ We chose to model the buildings in a 1800's English style. We also wanted there 
 ![Environment](https://github.com/user-attachments/assets/01ae3f81-17aa-440c-94b4-66771d06063e)
 ![Architecture](https://github.com/user-attachments/assets/0bb2196d-4fc9-4269-8c0e-0b4225f33ee5)
 
+---
+
 ## Style
 
 * Realistic environment
 * 1800's English architecture
+
+---
 
 ## Colors
 
@@ -36,15 +44,21 @@ We want to use dark and muddy colors, because the game is set at night and there
 
 ![Colors](https://github.com/user-attachments/assets/da8cbe49-15e0-4c3f-a86f-99e8f877cdd7)
 
+---
+
 ## Fonts
 
 [*Another Danger*](https://www.dafont.com/another-danger.font) by [The Branded Quotes](https://www.dafont.com/the-branded-quotes.d6189) for the title.
 
 [*Wizardry Night Font*](https://www.1001fonts.com/wizardry-night-font.html) by [Tokokoo](https://www.1001fonts.com/users/Tokokoo/) for other text.
 
+---
+
 ## Lighting
 
 We want a dim light coming from the handheld lantern and the street lanterns.
+
+---
 
 ## Textures
 
