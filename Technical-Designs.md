@@ -7,15 +7,6 @@
 
 ## Enemy AI Pathfinding Technical Design
 
-### Concept
-
-For this pathfinding system, I want to utilize Unreal Engine’s AI system. To make an Enemy’s pathfinding that can:
-
-- Follow the player
-- Attack/Jumpscare the player
-
-The enemy should also be able to have the correct animations and play different sounds like walking, attacking and maybe an ambient sound.
-
 ### Research
 
 #### Unreal’s AI system
