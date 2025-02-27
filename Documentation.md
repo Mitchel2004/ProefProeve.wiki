@@ -1,5 +1,5 @@
 # Documentation
-* [Enemy AI Pathfinding Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#enemy-ai)
+* [Enemy AI Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#enemy-ai)
 
 # Enemy AI
 
