@@ -1,6 +1,6 @@
 # Pipeline Agreements
 
-## Developer Pipeline
+## General Pipeline
 
 ### Engine
 
@@ -9,8 +9,19 @@ We will use Unreal Engine 5.5.3 with Blueprints.
 ### Revision Control
 
 We will use GitHub for Version Control and documentation.
+<br/>
+Documentation will first be written in Google Docs, which can then be converted to Markdown to be posted on the Wiki.
+All documentation will be done in English.
 
 ### Scrum
 
 We will use Trello for scrum planning.
-Stand-ups are documented in a text file (Microsoft Word).
+Stand-ups are documented in a text file (Microsoft Word) and is posted in our Microsoft Teams channel every week.
+
+---
+
+## Development Pipeline
+
+First we make a functional design of a feature, so we know what we want to make.
+<br/>
+After that, a technical design is made. That helps with understanding how we are going to implement the feature and possible optimizations.
