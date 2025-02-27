@@ -1,6 +1,8 @@
 # Functional Designs
 * [Enemy AI Pathfinding Functional Design](https://github.com/Mitchel2004/ProefProeve/wiki/Functional-Designs#enemy-ai-pathfinding-functional-design)
 
+---
+
 # Enemy AI Pathfinding Functional Design
 
 ## Behavior
