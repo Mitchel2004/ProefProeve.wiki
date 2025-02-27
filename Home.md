@@ -6,4 +6,5 @@
 * [Styleguide](https://github.com/Mitchel2004/ProefProeve/wiki/Styleguide)
 * [Pipeline Agreements](https://github.com/Mitchel2004/ProefProeve/wiki/Pipeline-Agreements)
 * [Blueprint Files](https://mitchel2004.github.io/BlueprintFiles/)
+* [Functional Designs]()
 * [Technical Designs](https://github.com/Mitchel2004/ProefProeve/wiki/Technical-Designs)
