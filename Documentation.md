@@ -1,6 +1,8 @@
 # Documentation
 * [Enemy AI Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#enemy-ai)
 
+---
+
 # Enemy AI
 
 ## Blueprints
