@@ -83,10 +83,6 @@ The animation can be handled via an Animation Blend Space, an asset where you ca
 
 ## Interaction System Technical Design
 
-### Concept
-
-With an interaction system we want to be able to collect items by pressing a key or colliding with them. The system should be scalable so we can reuse it for different objects. 
-
 ### Design
 
 A blueprint interface can be used to give interaction functionality between the player and objects. A raycast/collider would detect objects and check if they implement the interaction interface. If they do, the interface functions get called on the object.
