@@ -61,3 +61,24 @@ This environment query checks a cone in front of the AI for a valid point.
 ---
 
 ## Interaction System Documentation
+
+### Check Interaction
+
+The player will check for interactable objects every 1/60th of a second, instead of every tick.
+
+![BeginPlay](https://github.com/user-attachments/assets/5a8eeeae-fc0d-49a3-9e53-31fbc3f4ad70)
+
+In the `CheckInteraction` function, a line trace is used to check if an object implements BPI_Interaction.
+`OnInteractionLookAt` is called with a boolean, in case a UI for example needs to be displayed when the player looks at it.
+
+![CheckInteraction](https://github.com/user-attachments/assets/92750410-ce89-49e2-9f11-aae2943c76d8)
+
+### Input System & Interaction Triggering
+
+When the player triggers the IA_Interact action, `OnInteract` is called on the interaction interface with the last interactable that the player is looking at.
+
+![OnInteract](https://github.com/user-attachments/assets/eace5c3c-8d90-4bb1-934e-5c326d4a6bca)
+
+When the player collides with an object, it checks whether the other object implements the interaction interface and calls `OnInteractionCollision` if it does.
+
+![OnInteractionCollision](https://github.com/user-attachments/assets/6c5a3b73-332b-4f4a-a903-b0b8979bb4f5)
