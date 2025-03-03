@@ -1,10 +1,11 @@
 # Documentation
 
 * [Enemy AI Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#enemy-ai)
+* [Interaction System Documentation]()
 
 ---
 
-## Enemy AI
+## Enemy AI Documentation
 
 ### Blueprints
 
@@ -56,3 +57,7 @@ This environment query will check a small circle around the AI for a valid point
 #### EQ_Terrain  
 This environment query checks a cone in front of the AI for a valid point.  
 ![Snippet9](https://github.com/user-attachments/assets/2ebfd6e0-c798-42cd-85a7-9009192ea982)
+
+---
+
+## Interaction System Documentation
