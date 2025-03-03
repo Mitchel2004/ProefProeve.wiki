@@ -70,7 +70,7 @@ After any feedback has been processed, the branch may be merged with the target 
 * Models have the correct scale when put in the level.
 * Assets have the correct pivot point.
 * Assets either have no collision or the collision is non obstructive for the rest of the level.
-* Assets followsthe [asset naming conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Code-Conventions#file-names).
+* Assets follow the [asset naming conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Code-Conventions#file-names).
 
 #### Dev
 * Code is non-repetitive and decoupled.
