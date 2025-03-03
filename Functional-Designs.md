@@ -29,7 +29,7 @@ If the enemy is close enough (50cm radius) to the player it will attack and deal
 
 ### Concept
 
-With an interaction system we want to be able to collect items by pressing a key or colliding with them. The system should be scalable so we can reuse it for different objects.
+With an interaction system we want to be able to collect items by pressing a key (presumably `E` or `F`) or colliding with them. The system should be scalable so we can reuse it for different objects.
 
 ### Input System
 
