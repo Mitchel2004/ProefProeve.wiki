@@ -61,6 +61,14 @@ Replicated functions are prefixed with either `Multicast_`, `Server_` or `Client
 
 ---
 
+## Blueprints
+
+Try to keep the `Exec` node lines as straight as possible.
+<br/>
+Position new events and functions underneath each other. Related events and functions may be placed next to each other if that is more convenient.
+
+---
+
 ## Comments
 
 Every block of code needs to be commented with information about what the code does and/or why a specific thing is done.
