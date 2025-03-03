@@ -1,7 +1,7 @@
 # Documentation
 
-* [Enemy AI Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#enemy-ai)
-* [Interaction System Documentation]()
+* [Enemy AI Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#enemy-ai-documentation)
+* [Interaction System Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#interaction-system-documentation)
 
 ---
 
