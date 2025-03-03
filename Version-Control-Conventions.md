@@ -64,3 +64,8 @@ The description of the pull request should explain in more detail what the chang
 The files that were changed should be clearly listed so other people know where to look for the files.
 
 After any feedback has been processed, the branch may be merged with the target branch.
+
+### Feedback
+#### Art
+
+#### Dev
