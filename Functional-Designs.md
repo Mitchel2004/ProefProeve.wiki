@@ -40,6 +40,6 @@ The interaction system also requires an input system, which will handle the key 
 
 ## Stamina System Functional Design
 
-The stamina system will work together with the interaction system. The player will collect apples to gain stamina points, which will be displayed with a stamina bar. When the player sprints, the stamina bar will go down. When the player runs out of stamina, the player can no longer sprint.
+The stamina system will work together with the interaction system. The player will collect apples to gain stamina points, which will be displayed with a stamina bar. When the player sprints by pressing the `Shift` key, the stamina bar will go down. When the player runs out of stamina, the player can no longer sprint.
 
 Each apple gives the player ~12.5% stamina.
