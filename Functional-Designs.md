@@ -4,6 +4,7 @@
 * [Interaction System Functional Design](https://github.com/Mitchel2004/ProefProeve/wiki/Functional-Designs#interaction-system-functional-design)
 * [Health System Functional Design](https://github.com/Mitchel2004/ProefProeve/wiki/Functional-Designs#health-system-functional-design)
 * [Stamina System Functional Design](https://github.com/Mitchel2004/ProefProeve/wiki/Functional-Designs#stamina-system-functional-design)
+* [Spawn System Functional Design](https://github.com/Mitchel2004/ProefProeve/wiki/Functional-Designs#spawn-system-functional-design)
 
 ---
 
