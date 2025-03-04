@@ -2,7 +2,7 @@
 
 * [Enemy AI Pathfinding Functional Design](https://github.com/Mitchel2004/ProefProeve/wiki/Functional-Designs#enemy-ai-pathfinding-functional-design)
 * [Interaction System Functional Design](https://github.com/Mitchel2004/ProefProeve/wiki/Functional-Designs#interaction-system-functional-design)
-* [Stamina System Functional Design]()
+* [Stamina System Functional Design](https://github.com/Mitchel2004/ProefProeve/wiki/Functional-Designs#stamina-system-functional-design)
 
 ---
 
@@ -40,3 +40,4 @@ The interaction system also requires an input system, which will handle the key 
 
 ## Stamina System Functional Design
 
+The stamina system will work together with the interaction system. The player will collect apples to gain stamina points, which will be displayed with a stamina bar. When the player sprints, the stamina bar will go down. When the player runs out of stamina, the player can no longer sprint.
