@@ -34,4 +34,4 @@ Because we are only 2 developers, we will review each other's pull requests base
 
 ### Material instances
 
-For every material we need we use a material instance based on M_Materials this makes it easier to add the BaseColor, Normal, ORM textures to a material. It also makes it easier for unreal enginge to load materials.
+For every material we need we use a material instance based on `M_Materials` this makes it easier to add the BaseColor, Normal, ORM textures to a material. It also makes it easier for unreal enginge to load materials.
