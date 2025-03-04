@@ -39,9 +39,9 @@ Optionally a variant number can be added for different variants of a file.
 
 Textures follow an extra set of rules:
 
-`T_[FileName]_[Texture Type])`
+`T_[FileName]_[Suffix])`
 
-|TextureType|Type|
+|Suffix|Texture Type|
 |-----:|:-----|
 |BC|Base Color|
 |N|Normal|
