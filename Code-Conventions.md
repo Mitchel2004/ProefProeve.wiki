@@ -5,7 +5,7 @@
 The file names start with a prefix of the file type, followed by the file name in PascalCase.
 Optionally a variant number can be added for different variants of a file.
 
-`[PREFIX]_[FileName](_[Optional Variant Number])`
+`[Prefix]_[FileName](_[Optional Variant Number])`
 
 |Prefix|File Type|
 |-----:|:--------|
@@ -36,6 +36,17 @@ Optionally a variant number can be added for different variants of a file.
 |SMF|Static Mesh Foliage|
 |T|Texture|
 |WBP|Widget Blueprint|
+
+Textures follow an extra set of rules:
+
+`T_[FileName]_[Texture Type])`
+
+|TextureType|Type|
+|-----:|:-----|
+|BC|Base Color|
+|N|Normal|
+|ORM|Oclussion Rougness Metallic|
+|A|Alpha|
 
 ---
 
