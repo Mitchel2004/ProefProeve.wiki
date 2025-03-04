@@ -2,6 +2,7 @@
 
 * [Enemy AI Pathfinding Functional Design](https://github.com/Mitchel2004/ProefProeve/wiki/Functional-Designs#enemy-ai-pathfinding-functional-design)
 * [Interaction System Functional Design](https://github.com/Mitchel2004/ProefProeve/wiki/Functional-Designs#interaction-system-functional-design)
+* [Stamina System Functional Design]()
 
 ---
 
@@ -34,3 +35,8 @@ With an interaction system we want to be able to collect items by pressing a key
 ### Input System
 
 The interaction system also requires an input system, which will handle the key presses on interactable objects. For this project, only keyboard keys need to be handled.
+
+---
+
+## Stamina System Functional Design
+
