@@ -82,3 +82,36 @@ When the player triggers the IA_Interact action, `OnInteract` is called on the i
 When the player collides with an object, it checks whether the other object implements the interaction interface and calls `OnInteractCollision` if it does.
 
 ![OnInteractCollision](https://github.com/user-attachments/assets/6c5a3b73-332b-4f4a-a903-b0b8979bb4f5)
+
+---
+
+## Health System Documentation
+
+### Blueprints
+
+#### AC_HealthComponent
+
+The HealthComponent handles everything with health. For this game just taking damage and the amount of health.
+<br/>
+
+The damage function takes a 'damage' value and subtracts that from the health. It then calls a dispatcher notifying other systems that the object has taken damage with the amount of damage as parameter.
+
+![Snippet1](https://github.com/user-attachments/assets/709348c9-1d6b-4dc5-8ff6-24d5e5a9f332)
+
+### Widgets
+
+#### BWP_HealthUnit
+
+BWP_HealthUnit is the Heart icon that will display the amount of health.
+
+### BWP_Health
+
+BWP_Health displays all the BWP_HealthUnits based on the amount of player's health. 
+
+![Snippet2](https://github.com/user-attachments/assets/459ccc5a-8607-4f02-9d6b-74f5bd8022cc)
+![Snippet3](https://github.com/user-attachments/assets/efc98cb0-5b6c-43be-b8e6-3dcb0cf452c5)
+
+It also changes the health icons when the player is damaged.
+
+![Snippet4](https://github.com/user-attachments/assets/7cdb5291-35e0-4f86-bf98-181b24f58469)
+![Snippet5](https://github.com/user-attachments/assets/cad497d5-327b-459d-bb4a-91f3696a7ad5)
