@@ -2,7 +2,7 @@
 
 ## File Names
 
-The file names start with a prefix of the file type, followed by the file name in PascalCase.
+The file names start with a prefix of the file type, followed by the file name in `PascalCase`.
 Optionally a variant number can be added for different variants of a file.
 
 `[Prefix]_[FileName](_[Optional Variant Number])`
