@@ -27,3 +27,11 @@ First we make a functional design of a feature, so we know what we want to make.
 After that, a technical design is made. That helps with understanding how we are going to implement the feature and possible optimizations.
 
 Because we are only 2 developers, we will review each other's pull requests based on the [Pull Request Conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Version-Control-Conventions#pull-requests).
+
+---
+
+## Art Pipeline
+
+### Material instances
+
+For every material we need we use a material instance based on M_Materials this makes it easier to add the BaseColor, Normal, ORM textures to a material. It also makes it easier for unreal enginge to load materials.
