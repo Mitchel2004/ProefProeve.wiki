@@ -95,7 +95,7 @@ When the player collides with an object, it checks whether the other object impl
 The HealthComponent handles everything with health. For this game just taking damage and the amount of health.
 <br/>
 
-The damage function takes a 'damage' value and subtracts that from the health. It then calls a dispatcher notifying other systems that the object has taken damage with the amount of damage as parameter.
+The damage function takes a damage value and subtracts that from the health. It then calls a dispatcher notifying other systems that the object has taken damage with the amount of damage as parameter.
 
 ![Snippet1](https://github.com/user-attachments/assets/709348c9-1d6b-4dc5-8ff6-24d5e5a9f332)
 
