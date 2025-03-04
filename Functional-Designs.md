@@ -54,3 +54,9 @@ When the player sprints by pressing the `Shift` key, the stamina bar will go dow
 Each apple gives the player ~12.5% stamina.
 <br/>
 Sprinting increases the player's speed by 
+
+---
+
+## Spawn System Functional Design
+
+The Spawn system will make sure the key can start at an undefined amount of spawn points to add replayability.
