@@ -25,3 +25,7 @@ The first thing you should do when opening GitHub Desktop is fetch, fetching in 
 
 ![image](https://github.com/user-attachments/assets/b68aafae-5294-41d1-bc20-593d32471af0)
 
+## Branches
+
+
+
