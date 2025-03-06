@@ -1,6 +1,11 @@
 # Version Control Conventions
 
-## Git with Sourcetree
+## Git: How To
+
+Git version control can be managed in the terminal, or with graphical programs to make it easier:
+
+* [GitHub Desktop](https://github.com/Mitchel2004/ProefProeve/wiki/Github-desktop)
+* [Sourcetree](https://github.com/Mitchel2004/ProefProeve/wiki/Sourcetree)
 
 ## Branches
 
