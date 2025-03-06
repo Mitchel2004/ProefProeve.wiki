@@ -65,6 +65,10 @@ Examples: `art/BlockoutLevel`, `art/StartUI`
 
 In the demo folder are all branches of which a demo build has been made. No work should be done on these branches. They should only have a demo build that is published on the Releases page.
 
+### Pulling
+
+If a 
+
 ## Commit Messages
 
 Every commit needs a message describing what has changed.
