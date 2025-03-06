@@ -61,6 +61,10 @@ In the art folder are all branches that contain an art component. After the art 
 <br/>
 Examples: `art/BlockoutLevel`, `art/StartUI`
 
+##### Demo
+
+In the demo folder are all branches of which a demo build has been made. No work should be done on these branches. They should only have a demo build that is published on the Releases page.
+
 ## Commit Messages
 
 Every commit needs a message describing what has changed.
