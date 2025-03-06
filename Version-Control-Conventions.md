@@ -1,5 +1,19 @@
 # Version Control Conventions
 
+## Git with Sourcetree
+
+### Cloning
+
+To start working on a GitHub project, you need to clone it. Go to the project on GitHub, and find the green Code button on the main page. There you can copy the URL of the repository.
+
+![Copy](https://github.com/user-attachments/assets/87428400-5bf1-4267-8252-3d6abc1639fa)
+
+### Fetching
+The first thing you should do when you want to do something on Sourcetree, is fetching. Fetching checks for updates in Git, so you don't accidentally pull something that you don't want and didn't know existed.
+
+![Fetching](https://github.com/user-attachments/assets/b94e8dac-9af9-4337-91cc-8b0e5c79dd49)
+
+
 ## Commit Messages
 
 Every commit needs a message describing what has changed.
