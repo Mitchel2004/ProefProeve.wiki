@@ -23,7 +23,9 @@ The first thing you should do when you want to do something on Sourcetree, is fe
 
 ## Branches
 
-On the left side you can view all the branches of the project. Under "Branches" are all your local branches (the ones on your device). Under "Remotes" are all the online branches (the ones on GitHub). All remote branches start with `origin/`. To switch to a branch, double click it. Once you switch to a remote branch, it is copied to your local branches.
+On the left side you can view all the branches of the project. Under "Branches" are all your local branches (the ones on your device). Under "Remotes" are all the online branches (the ones on GitHub). All remote branches start with `origin/`.
+
+To switch to a branch, double click it. Once you switch to a remote branch, it is copied to your local branches.
 
 ![Branches](https://github.com/user-attachments/assets/9ce74ce0-9a84-41aa-a470-158a55e49e5f)
 
