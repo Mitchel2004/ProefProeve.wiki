@@ -1,5 +1,6 @@
 # GitHub Desktop
 
+### **Be sure to CLOSE Unreal Engine if you do anything using Git**
 ## Cloning
 To start working on a GitHub project, you need to clone it. Go to the project on GitHub, and find the green Code button on the main page. There you can copy the URL of the repository.
 
@@ -19,7 +20,7 @@ Then under url paste the url and choose an **empty** folder you want your projec
 
 ## Fetching
 
-The first thing you should do when opening GitHub Desktop is fetch, fetching in GitHub Desktop checks Git for updates you don't have yet. If you are not up-to-data the button will tell you to pull.
+The first thing you should do when opening GitHub Desktop is fetch, fetching in GitHub Desktop checks Git for updates you don't have yet. If you are not up-to-date the button will tell you to [pull](https://github.com/Mitchel2004/ProefProeve/wiki/GitHub-Desktop#pulling). **Note:** Always fetch before commiting or when having switched to another branch.
 
 ![image](https://github.com/user-attachments/assets/cc996a84-d757-491d-918d-ccc110734826)
 
@@ -27,5 +28,50 @@ The first thing you should do when opening GitHub Desktop is fetch, fetching in 
 
 ## Branches
 
+When you click on your current branch a dropdown will appear with all branches, all branches that start with origin/ are remote branches. When you click on a branch you switch to it, if the branch is remote it becomes a local branch.
+
+![image](https://github.com/user-attachments/assets/fbb73984-97ed-4dd2-9f6e-8de965b03652)
+
+## Creating
+
+When you start working on a new userstory you have to create a new branch. All new branches should start from `develop` so be sure you are on this branch when creating a new one.
+<br>
+
+To create a new branch press `new branch` in the branches dropdown.
+
+![image](https://github.com/user-attachments/assets/972c38db-8d14-4b10-ad54-8382e1249a2f)
+
+Make sure you have selected `develop` not `main` (`develop` should be blue), and make sure the branch follows the [naming convention](https://github.com/Mitchel2004/ProefProeve/wiki/Version-Control-Conventions#folders).
+
+![image](https://github.com/user-attachments/assets/a71c0fa2-84f4-4074-8f35-9ab84de4bf36)
+
+## Pulling
+
+If there is an update on the branch you are working on you should pull the new changes to your local branch from the remote branch. This is done by just pressing pull. **Note:** Always pull before commiting if it says so after fetching.
+
+![image](https://github.com/user-attachments/assets/b68aafae-5294-41d1-bc20-593d32471af0)
+
+## Stashing
+
+When you switch branches but you have changes on the branch you swicth from you can either stash these changes or move them to the branch you are switching to. 
+
+![image](https://github.com/user-attachments/assets/f6dc38d6-e158-4d86-807e-e66877151e19)
 
 
+Stashing means that the changes will be kept on the original branch but not locally or remotely, but in the `stash`. If you want see what's in the stash you have to press `view stash`.
+
+![image](https://github.com/user-attachments/assets/925153f6-0cf8-4524-870c-f0309bc49a6a)
+
+It should look something like this:
+
+![image](https://github.com/user-attachments/assets/db454b75-c2f4-4a64-9534-8b81a9c930e3)
+
+Here you can either `restore` or `discard`. By restoring you get everything from the stash back on your local branch. By discarding everything in the stash will be reverted back to the latest remote commit.
+
+## Commiting
+
+When you are done with a task or it is the end of the day, you should commit all your changes. By commiting you make the changes you made ready to be updated on the remote branch. In GitHub pages you can write a required summary and a discription, we only write a summary following the [commit conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Version-Control-Conventions#commit-messages). Then press commit to `branch name`.
+
+![image](https://github.com/user-attachments/assets/c263a301-201d-4174-9ca2-03ac2cdafd32)
+
+## Pushing
