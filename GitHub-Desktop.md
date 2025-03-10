@@ -75,3 +75,27 @@ When you are done with a task or it is the end of the day, you should commit all
 ![image](https://github.com/user-attachments/assets/c263a301-201d-4174-9ca2-03ac2cdafd32)
 
 ## Pushing
+
+When you have commited your changes, at the top of the screen the `fetch` button will become a `push` button. By clicking `push` all changes are pushed to the remote branch.
+
+![afbeelding](https://github.com/user-attachments/assets/57c53f04-4aac-4bc4-8ae5-d7fb29713d34)
+
+## Merging
+
+At the bottom of the branch list press the button `choose a branch to merge into BRANCH NAME`. 
+
+![afbeelding](https://github.com/user-attachments/assets/2e9e3dbc-8691-41c5-be5d-f97314db8de7)
+
+Choose the branch you want to merge into your local branch (most likely `develop`). 
+
+![afbeelding](https://github.com/user-attachments/assets/eec331e6-c4bd-4753-9c98-98c6020d647c)
+
+Then push the new merge if there aren't any [merge conflicts](https://github.com/Mitchel2004/ProefProeve/wiki/GitHub-Desktop#merge-conflicts).
+
+![afbeelding](https://github.com/user-attachments/assets/5fd80b46-2a31-4c25-a044-35d0988472f0)
+
+### Merge Conflicts
+
+If there is a merge conflict
+
+## Pull Requests
