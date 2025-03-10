@@ -60,3 +60,29 @@ Stashed saves will be shown on the left side under "Stashes". Right-click them t
 ![Stash Example](https://github.com/user-attachments/assets/467c2e1e-8e77-412c-9df9-483c85fda2d6)
 
 ![Apply Stash](https://github.com/user-attachments/assets/bc356831-aa88-4f25-8bf6-6e251222d0c5)
+
+## Committing
+
+After you finish working on something or want to save your changes on the remote branch, you have to commit your changes. On the left side under "Workspace" you can go to "File Status". Here you can see your changed files and stage/commit them.
+
+![Workspace](https://github.com/user-attachments/assets/2c136662-a325-4b46-b6ce-8d2cc9a42731)
+
+Staging files means selecting what files you want to commit and push. Usually that's all of them, but not always. You can select files in the bottom window and then press "Stage Selected", or you can simply press "Stage All" to stage all files. The stages files (the ones you will commit) will show in the top window.
+
+![Stage](https://github.com/user-attachments/assets/ae5897a3-32ed-4cf5-a480-a2b9d764d951)
+
+After that, you can write a commit message in the input at the bottom, following the [commit message conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Version-Control-Conventions#commit-messages). You can also check the checkbox below to automatically push as well.
+
+![Commit Message](https://github.com/user-attachments/assets/a8c578b2-fc15-47c4-874e-b0db994add01)
+
+## Pushing
+
+After you have committed changes, you can push those commits to the remote branch. This will change the files online to the ones you updated.
+
+![Push](https://github.com/user-attachments/assets/2955b612-e752-4055-a24d-e0121d5e7320)
+
+## Merging
+
+
+
+### Merge Conflicts
