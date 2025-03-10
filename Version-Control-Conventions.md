@@ -4,7 +4,7 @@
 
 Git version control can be managed in the terminal, or with graphical programs to make it easier:
 
-* [GitHub Desktop](https://github.com/Mitchel2004/ProefProeve/wiki/Github-desktop)
+* [GitHub Desktop](https://github.com/Mitchel2004/ProefProeve/wiki/GitHub-Desktop)
 * [Sourcetree](https://github.com/Mitchel2004/ProefProeve/wiki/Sourcetree)
 
 ## Branches
