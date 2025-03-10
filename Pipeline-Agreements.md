@@ -18,7 +18,7 @@ All writing will be done in **English**.
 
 We will use Git for Version Control.
 <br/>
-For Git, we use [GitHub Desktop](https://github.com/Mitchel2004/ProefProeve/wiki/Github-desktop) and/or [Sourcetree](https://github.com/Mitchel2004/ProefProeve/wiki/Sourcetree).
+For Git, we use [GitHub Desktop](https://github.com/Mitchel2004/ProefProeve/wiki/GitHub-Desktop) and/or [Sourcetree](https://github.com/Mitchel2004/ProefProeve/wiki/Sourcetree).
 
 ### Scrum
 
