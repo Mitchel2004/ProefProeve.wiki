@@ -27,7 +27,7 @@ On the left side you can view all the branches of the project. Under "Branches" 
 
 ![Branches](https://github.com/user-attachments/assets/9ce74ce0-9a84-41aa-a470-158a55e49e5f)
 
-**If you switch branches, make sure you fully close Unreal Engine!** And if you still have uncommitted changes, switching will fail. If you then still need to switch without committing, you can [Stash]() your changes.
+**If you switch branches, make sure you fully close Unreal Engine!** And if you still have uncommitted changes, switching will fail. If you then still need to switch without committing, you can [Stash](https://github.com/Mitchel2004/ProefProeve/wiki/Sourcetree#stashing) your changes.
 
 ### Creating
 
