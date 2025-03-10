@@ -1,8 +1,10 @@
 # Sourcetree
 
+### Notice: **Always make sure Unreal Engine is fully closed before doing anything on Sourcetree/Git**
+
 ## Cloning
 
-To start working on a GitHub project, you need to clone it. Go to the project on GitHub, and find the green Code button on the main page. There you can copy the URL of the repository.
+To start working on a GitHub project, you need to clone it. Go to the project on GitHub, and find the green "Code" button on the main page. There you can copy the URL of the repository.
 
 ![Copy](https://github.com/user-attachments/assets/87428400-5bf1-4267-8252-3d6abc1639fa)
 
@@ -15,13 +17,13 @@ There you can paste the URL in the first input (Source Path) and choose a locati
 ![Paste](https://github.com/user-attachments/assets/38f9b4df-33d5-43a0-98fa-390a7ebac57b)
 
 ## Fetching
-The first thing you should do when you want to do something on Sourcetree, is fetching. Fetching checks for updates in Git, so you don't accidentally pull something that you don't want and didn't know existed. Do this by pressing Fetch and then OK.
+The first thing you should do when you want to do something on Sourcetree, is fetching. Fetching checks for updates in Git, so you don't accidentally pull something that you don't want and didn't know existed. Do this by pressing "Fetch" and then "OK".
 
 ![Fetching](https://github.com/user-attachments/assets/b94e8dac-9af9-4337-91cc-8b0e5c79dd49)
 
 ## Branches
 
-On the left side you can view all the branches of the project. Under Branches are all your local branches (the ones on your device). Under Remotes are all the online branches (the ones on GitHub). All remote branches start with `origin/`. To switch to a branch, double click it. Once you switch to a remote branch, it is copied to your local branches.
+On the left side you can view all the branches of the project. Under "Branches" are all your local branches (the ones on your device). Under "Remotes" are all the online branches (the ones on GitHub). All remote branches start with `origin/`. To switch to a branch, double click it. Once you switch to a remote branch, it is copied to your local branches.
 
 ![Branches](https://github.com/user-attachments/assets/9ce74ce0-9a84-41aa-a470-158a55e49e5f)
 
@@ -29,10 +31,32 @@ On the left side you can view all the branches of the project. Under Branches ar
 
 ### Creating
 
-When working on a new userstory, you should create a new branch. New branches should always start from `develop`. So when you're on the `develop` branch, press Branch in the menu.
+When working on a new userstory, you should create a new branch. New branches should always start from `develop`. So when you're on the `develop` branch, press "Branch" in the menu.
 
 ![Branch](https://github.com/user-attachments/assets/27f2926f-f331-4f92-995b-f62294cfeb69)
 
 Then you can enter a name for the branch, following the [naming conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Version-Control-Conventions#folders).
 
 ![Create](https://github.com/user-attachments/assets/85ff27f6-9ce1-46b5-8e90-912463817435)
+
+## Pulling
+
+If a new version of a branch is available, which means there are updated files on the remote branch, you can pull those changes to your local branch. After you fetched changes, you can see if there is anything to pull by looking if there is a number on the "Pull" button. Press "Pull" while you're on the branch you want to pull the changes of to update your local branch, then press "OK". **Make sure you fully close Unreal Engine before doing this!**
+
+![Pull](https://github.com/user-attachments/assets/7b2ed3df-a6c0-4cf5-9acd-8254558d1e18)
+
+## Stashing
+
+Stashing is not recommended, but can be useful when absolutely needed. Stashing is when you move your working files and save them for later, instead of committing them. An example for this use is when you need to check the remote branch without your changes.
+
+When you press "Stash" you can type a name for the stash save. This can be a short name of what you were working on.
+
+![Stash](https://github.com/user-attachments/assets/ef99bac2-9d56-4c68-afa5-52a6a905cf99)
+
+![Stash Name](https://github.com/user-attachments/assets/53e8c71f-557b-402b-b705-5b75fc94cb8c)
+
+Stashed saves will be shown on the left side under "Stashes". Right-click them to choose to apply the save into the current branch, or delete the stash and all changes in that stash.
+
+![Stash Example](https://github.com/user-attachments/assets/467c2e1e-8e77-412c-9df9-483c85fda2d6)
+
+![Apply Stash](https://github.com/user-attachments/assets/bc356831-aa88-4f25-8bf6-6e251222d0c5)
