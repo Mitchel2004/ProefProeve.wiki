@@ -3,7 +3,7 @@
 * [Backlog & Planning](https://trello.com/b/lLn5gLPr/groep-9) (Trello)
 * [Code Conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Code-Conventions)
 * [Version Control Conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Version-Control-Conventions)
-    * [GitHub Desktop](https://github.com/Mitchel2004/ProefProeve/wiki/Github-desktop)
+    * [GitHub Desktop](https://github.com/Mitchel2004/ProefProeve/wiki/GitHub-Desktop)
     * [Sourcetree](https://github.com/Mitchel2004/ProefProeve/wiki/Sourcetree)
 * [Scrum Conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Scrum-Conventions)
 * [Styleguide](https://github.com/Mitchel2004/ProefProeve/wiki/Styleguide)
