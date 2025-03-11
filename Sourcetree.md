@@ -85,9 +85,12 @@ After you have committed changes, you can push those commits to the remote branc
 
 ## Merging
 
-When you need files from another branch or you need to pull the latest `develop` branch into your current branch, you can merge branches. 
+When you need files from another branch or you need to pull the latest `develop` branch into your current branch, you can merge branches. To merge a branch into your current branch, press "Merge" in the menu.
 
 ![Merge](https://github.com/user-attachments/assets/43dbd73a-974e-48e4-81f6-744a46d3e8f5)
 
+Then you get a window where you can select the branch/commit that you want to have merged into your current branch. Just click on the commit you need, and press "OK". **Make sure you fully close Unreal Engine before doing this!**
+
+![Merge Branch](https://github.com/user-attachments/assets/f75839ea-6075-4b34-9bd5-829020f8d06d)
 
 ### Merge Conflicts
