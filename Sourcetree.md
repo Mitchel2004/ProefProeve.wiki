@@ -85,7 +85,8 @@ After you have committed changes, you can push those commits to the remote branc
 
 ## Merging
 
-When you need files from another branch, or you need to pull the latest
+When you need files from another branch or you need to pull the latest `develop` branch into your current branch, you can merge branches. 
+
 ![Merge](https://github.com/user-attachments/assets/43dbd73a-974e-48e4-81f6-744a46d3e8f5)
 
 
