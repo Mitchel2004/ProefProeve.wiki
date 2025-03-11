@@ -94,3 +94,4 @@ Then you get a window where you can select the branch/commit that you want to ha
 ![Merge Branch](https://github.com/user-attachments/assets/f75839ea-6075-4b34-9bd5-829020f8d06d)
 
 ### Merge Conflicts
+
