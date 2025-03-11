@@ -96,6 +96,28 @@ Then push the new merge if there aren't any [merge conflicts](https://github.com
 
 ### Merge Conflicts
 
-If there is a merge conflict
+If there is a merge conflict It will give this message. 
+
+![image](https://github.com/user-attachments/assets/9182994e-51bb-4bfe-ad1d-e3f8af1829ac)
+
+You can resolve a merge conflict by either choosing the modified file from the local branch or the remote branch you are merging from.
+
+![image](https://github.com/user-attachments/assets/6fce4826-d306-4d70-ba01-32fac8faa240)
+
+**Note: ** You might have to redo some things in the files that had merge conflicts.
 
 ## Pull Requests
+
+When you are done with the userstory you can create a pull request by pressing preview pull request.
+
+![image](https://github.com/user-attachments/assets/a85abd12-b1dc-4509-90c5-31027aaec5b1)
+
+It will open a window like this.
+
+![image](https://github.com/user-attachments/assets/ab54f08a-8d3c-4ab5-9607-7459b1a89cdd)
+
+For the branch to merge into select develop. and press create pull request, you should be send to the GitHub website.
+
+![image](https://github.com/user-attachments/assets/b256f381-103c-4002-8a75-41683fef3649)
+
+
