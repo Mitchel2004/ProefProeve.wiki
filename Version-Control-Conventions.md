@@ -66,6 +66,8 @@ For example, `<Art> [Player]: Added eyes to character material` makes it clear w
 
 When a branch has been finished, a [pull request](https://github.com/Mitchel2004/ProefProeve/pulls) can be made. This will allow other collaborators to review and test the changes before it is merged with another branch.
 
+![image](https://github.com/user-attachments/assets/0c942f02-3196-4b53-b3e1-a3be50eabc75)
+
 The title of the new pull request should be the full name of the branch, for example: `feature/PlayerMovement`.
 <br/>
 The description of the pull request should explain in more detail what the changes are and how they can possibly be tested.
