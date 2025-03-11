@@ -3,6 +3,7 @@
 * [Enemy AI Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#enemy-ai-documentation)
 * [Interaction System Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#interaction-system-documentation)
 * [Health System Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#health-system-documentation)
+* [Stamina System Documentation]()
 
 ---
 
@@ -105,7 +106,7 @@ The damage function takes a damage value and subtracts that from the health. It 
 
 BWP_HealthUnit is the Heart icon that will display the amount of health.
 
-### BWP_Health
+#### BWP_Health
 
 BWP_Health displays all the BWP_HealthUnits based on the amount of player's health. 
 
@@ -116,3 +117,29 @@ It also changes the health icons when the player is damaged.
 
 ![Snippet4](https://github.com/user-attachments/assets/7cdb5291-35e0-4f86-bf98-181b24f58469)
 ![Snippet5](https://github.com/user-attachments/assets/cad497d5-327b-459d-bb4a-91f3696a7ad5)
+
+---
+
+## Stamina System Documentation
+
+### WBP_StaminaBar
+
+The stamina bar works with a percentage of 0 to 1 (0-100%). There are two custom events that can be called to add/subtract stamina from that bar. Those values should also be clamped between 0 and 1.
+
+![Stamina Bar](https://github.com/user-attachments/assets/eface90b-25c4-452e-b83b-edc6f56564f2)
+
+### BP_StaminaPoint
+
+The stamina point can be placed in a level for the player to interact with. It implements the BPI_Interaction interface and increases the player's stamina before destroying itself.
+
+![Stamina](https://github.com/user-attachments/assets/36ee88eb-9fff-4e96-ae99-fe46447afb2d)
+
+### Sprinting
+
+As the player sprints, the player loses stamina.
+
+![Lose Stamina](https://github.com/user-attachments/assets/b7bf0602-4cf4-4220-8f12-1899c0d01332)
+
+When the stamina runs out, the player won't be able to sprint anymore.
+
+![Sprinting](https://github.com/user-attachments/assets/fa806e99-3ec4-4346-9193-b7acba696df1)
