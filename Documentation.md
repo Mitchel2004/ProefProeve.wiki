@@ -4,6 +4,7 @@
 * [Interaction System Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#interaction-system-documentation)
 * [Health System Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#health-system-documentation)
 * [Stamina System Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#stamina-system-documentation)
+* [Spawn System Documentation](https://github.com/Mitchel2004/ProefProeve/wiki/Documentation#spawn-system-documentation)
 
 ---
 
