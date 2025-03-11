@@ -143,3 +143,24 @@ As the player sprints, the player loses stamina.
 When the stamina runs out, the player won't be able to sprint anymore.
 
 ![Sprinting](https://github.com/user-attachments/assets/fa806e99-3ec4-4346-9193-b7acba696df1)
+
+---
+
+## Spawn System Documentation
+
+### BP_SpawnPoint
+
+This blueprint has one event for spawning a new object.
+
+![image](https://github.com/user-attachments/assets/f0413bab-c6a7-4a43-8a2a-36a3f4b117ed)
+
+After spawning a new object it checks if it should be able to respawn, if so it will call a timer after the current object is destroyed.
+
+![image](https://github.com/user-attachments/assets/da4c1ff3-ce3b-4bf2-9aa7-817eb6c48184)
+
+### BP_SpawnManager
+
+The spawn manager handles spawning an object on a random spawn point from a list of spawnpoints.
+
+![image](https://github.com/user-attachments/assets/0ddb1890-a4f1-449b-b14f-9b2aca35c887)
+
