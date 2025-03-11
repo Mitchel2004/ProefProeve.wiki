@@ -116,7 +116,7 @@ It will open a window like this.
 
 ![image](https://github.com/user-attachments/assets/ab54f08a-8d3c-4ab5-9607-7459b1a89cdd)
 
-For the branch to merge into select develop. and press create pull request, you should be send to the GitHub website.
+For the branch to merge into select develop. and press create pull request, you should be send to the GitHub website. Here you follow the [pull request conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Version-Control-Conventions#pull-requests).
 
 ![image](https://github.com/user-attachments/assets/b256f381-103c-4002-8a75-41683fef3649)
 
