@@ -30,6 +30,7 @@ Optionally a variant number can be added for different variants of a file.
 |NS|Niagara System|
 |PPM|Post Process Material|
 |S|Structure|
+|SPR|Sprite|
 |SC|Sound Cue|
 |SKM|Skeletal Mesh|
 |SM|Static Mesh|
@@ -47,7 +48,6 @@ Textures follow an extra set of rules:
 |N|Normal|
 |ORM|Oclussion Rougness Metallic|
 |A|Alpha|
-|Sprite|Sprite|
 
 ---
 
