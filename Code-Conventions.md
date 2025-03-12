@@ -47,6 +47,7 @@ Textures follow an extra set of rules:
 |N|Normal|
 |ORM|Oclussion Rougness Metallic|
 |A|Alpha|
+|Sprite|Sprite|
 
 ---
 
