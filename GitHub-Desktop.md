@@ -70,7 +70,7 @@ Here you can either `restore` or `discard`. By restoring you get everything from
 
 ## Commiting
 
-When you are done with a task or it is the end of the day, you should commit all your changes. By commiting you make the changes you made ready to be updated on the remote branch. In GitHub pages you can write a required summary and a discription, we only write a summary following the [commit conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Version-Control-Conventions#commit-messages). Then press commit to `branch name`.
+When you are done with a task or it is the end of the day, you should commit all your changes. By commiting you make the changes you made ready to be updated on the remote branch. In GitHub Desktop you can write a required summary and a discription, we only write a summary following the [commit conventions](https://github.com/Mitchel2004/ProefProeve/wiki/Version-Control-Conventions#commit-messages). Then press commit to `branch name`.
 
 ![image](https://github.com/user-attachments/assets/c263a301-201d-4174-9ca2-03ac2cdafd32)
 
